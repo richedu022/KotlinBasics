@@ -16,11 +16,11 @@ fun main(args: Array<String>)
     var number:Int = readln().toInt()
     if (number % 2 == 0 )
     {
-        println("$number is odd")
+        println("$number is even")
     }
     else
     {
-        println("$number is even")
+        println("$number is odd")
     }
 
 
