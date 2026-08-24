@@ -13,14 +13,14 @@ fun main(args: Array<String>)
 
     print("Enter a number: ")
 
-    var number:Int = readLine()!!.toInt()
+    var number:Int = readln().toInt()
     if (number % 2 == 0 )
     {
-        println("$number is odd")
+        println("$number is even")
     }
     else
     {
-        println("$number is even")
+        println("$number is odd")
     }
 
 
@@ -35,7 +35,7 @@ fun main(args: Array<String>)
 
     print("Enter a your age: ")
 
-    var yourAge:Int = readLine()!!.toInt()
+    var yourAge:Int = readln().toInt()
     if (yourAge < 13)
     {
         println("You are a kid")
@@ -65,9 +65,9 @@ fun main(args: Array<String>)
      */
 
     print("Please enter 3 numbers: ")
-    var number1:Int = readLine()!!.toInt()
-    var number2:Int = readLine()!!.toInt()
-    var number3:Int = readLine()!!.toInt()
+    var number1:Int = readln().toInt()
+    var number2:Int = readln().toInt()
+    var number3:Int = readln().toInt()
 
     var largestNumber: Int
 

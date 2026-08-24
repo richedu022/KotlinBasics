@@ -7,7 +7,7 @@ fun main(args: Array<String>)
         when can produce the message itself
      */
     print("I know I already asked, but humour me... enter your age again: ")
-    val currentAge = readLine()!!.toInt()
+    val currentAge = readln().toInt()
 
     val message = when {
         currentAge < 13 -> "Child... snacks are still tax free!"
@@ -32,7 +32,7 @@ fun main(args: Array<String>)
             It can return whatever value the branch produces.
      */
     print("Enter a number from 1 to 3: ")
-    val value = readLine()!!.toInt()
+    val value = readln().toInt()
 
     val result = when (value) {
         1 -> "You chose ONE"          // String
@@ -52,7 +52,7 @@ fun main(args: Array<String>)
      */
 
     print("Enter a number and I will tell you if it is even or odd: ")
-    val number = readLine()!!.toInt()
+    val number = readln().toInt()
 
     val answer = when
     {
