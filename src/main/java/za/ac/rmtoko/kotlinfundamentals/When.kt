@@ -21,7 +21,7 @@ fun main(args: Array<String>)
     // 1. Basic when statement | Can Match a Single value
     print("Please enter a day of the week: ")
 
-    var dayNumber: Int = readLine()!!.toInt()
+    var dayNumber: Int = readln().toInt()
     var day: String = ""
 
     when (dayNumber)
@@ -45,7 +45,7 @@ fun main(args: Array<String>)
      */
 
     print("Enter a day number (1 to 7): ")
-    val selectedDay: Int = readLine()!!.toInt()
+    val selectedDay: Int = readln().toInt()
 
     when (selectedDay) {
         1, 2, 3, 4, 5 -> println("Weekday")
@@ -58,7 +58,7 @@ fun main(args: Array<String>)
 
     print("Enter your age: ")
 
-    var age: Int = readLine()!!.toInt()
+    var age: Int = readln().toInt()
 
     when (age)
     {
@@ -73,7 +73,7 @@ fun main(args: Array<String>)
     // 4. when as a statement
     print("Please enter your Emeris module score: ")
 
-    var scoreEmeris: Int = readLine()!!.toInt()
+    var scoreEmeris: Int = readln().toInt()
 
     /*
         Your editor shows the ≤ symbols, it is essentially helping you see what the Kotlin range means.
@@ -96,7 +96,7 @@ fun main(args: Array<String>)
     // 5. Can return a value version
     print("Please enter your score: ")
 
-    var score: Int = readLine()!!.toInt()
+    var score: Int = readln().toInt()
 
     /* The when is producing a value, which is then stored in the grade variable.
        This is called a when expression. For example, if score = 60, Kotlin
@@ -159,7 +159,7 @@ fun main(args: Array<String>)
      */
 
     print("I know I already asked, but humour me... enter your age again: ")
-    val currentAge = readLine()!!.toInt()
+    val currentAge = readln().toInt()
 
     when
     {
@@ -172,7 +172,7 @@ fun main(args: Array<String>)
     // 7. Can Perform Multiple Actions in a Branch
 
     print("Choose your action: ")
-    val choice = readLine()!!.toInt()
+    val choice = readln().toInt()
 
     when (choice) {
         1 -> {
